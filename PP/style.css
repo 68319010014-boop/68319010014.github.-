@@ -1,0 +1,59 @@
+/* Element Selector */
+body{
+    background: linear-gradient(to right, #74ebd5, #9face6);
+    font-family: Tahoma, sans-serif;
+}
+
+/* Class Selector */
+.card{
+    width: 550px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 25px;
+    border: 3px solid #0d6efd;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.card:hover{
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+h1{
+    color: #0d6efd;
+}
+
+h2{
+    color: #198754;
+}
+
+p, li{
+    color: #333;
+}
+
+ul{
+    text-align: left;
+}
+
+/* ID Selector */
+#profile{
+    width: 180px;
+    height: 180px;
+    border: 4px solid #0d6efd;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    margin-bottom: 15px;
+}
+
+/* Class Selector */
+.section{
+    background-color: #f8f9fa;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
